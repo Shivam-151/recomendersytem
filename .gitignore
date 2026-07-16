@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments
+venv/
+.env
+
+# Data
+data/raw/
+data/processed/
+
+# Models
+models/*.pkl
+
+# Logs
+logs/
